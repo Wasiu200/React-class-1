@@ -1,0 +1,23 @@
+.card{
+  background-color: gold;
+  text-align: center;
+  padding: 10px 14px;
+  width: 30%;
+
+
+}
+
+.sty{ 
+  background-color: wheat;
+}
+
+.sty1{
+background-color: burlywood;
+}
+
+.sty2{
+  background-color: burlywood;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 16px;
+}
